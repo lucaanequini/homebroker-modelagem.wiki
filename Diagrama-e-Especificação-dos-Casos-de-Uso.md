@@ -1,2 +1,3 @@
 # Diagrama UML
-![image](https://github.com/user-attachments/assets/1f44b546-f8e4-4e42-ab18-dcd275c5e3fb)
+![image](https://github.com/user-attachments/assets/df5b8077-87cb-41e3-9a38-9de0a59c847d)
+
