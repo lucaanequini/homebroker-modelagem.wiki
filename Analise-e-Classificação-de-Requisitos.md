@@ -38,8 +38,8 @@
 * RNF 04 - Configurar Alertas de cotação por e-mail ou SMS
 * RNF 05 - criar "guia do iniciante" para novos usuários
 * RNF 06 - Apresentar gráfico intraday e histórico da ação
-* RNF 07 - apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo
-* RNF 08 - enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas
+* RNF 07 - Apresentar valor atual, abertura, fechamento anterior, máximo e mínimo
+* RNF 08 - Enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas
 * RNF 09 - Exibir Data/hora do último login
 
 # Regras de Negócio
