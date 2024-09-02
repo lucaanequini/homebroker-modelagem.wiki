@@ -9,6 +9,8 @@
 | **Fluxo Exceção** | 3a. Se ocorrer um erro no servidor durante a criação da conta, o sistema informa o usuário e solicita que tente novamente mais tarde. |
 
 
+***
+
 | **Identificação**  | UC-02: Login |
 |-------------------|-----------------|
 | **Função**        | Permitir que um usuário cadastrado realize o login no sistema. |
@@ -19,6 +21,7 @@
 | **Fluxo Alternativo** | 4a. Se a senha estiver incorreta, o sistema informa o usuário e oferece a opção de recuperação de senha. |
 | **Fluxo Exceção** | 3a. Se o servidor estiver indisponível, o sistema exibe uma mensagem de erro e solicita que o usuário tente novamente mais tarde. |
 
+***
 
 | **Identificação**  | UC-03: Ordem de Compra |
 |-------------------|-----------------|
@@ -29,3 +32,5 @@
 | **Fluxo principal** | 1. O usuário seleciona a opção de compra de ações.<br>2. O usuário insere os detalhes da compra (quantidade, preço, etc.).<br>3. O sistema verifica se há saldo disponível.<br>4. Se houver saldo, a ordem é registrada e enviada para a API da B3.<br>5. O sistema confirma a criação da ordem e atualiza a carteira do usuário. |
 | **Fluxo Alternativo** | 3a. Se não houver saldo suficiente, o sistema informa o usuário e cancela a operação. |
 | **Fluxo Exceção** | 4a. Se ocorrer um erro na comunicação com a API da B3, o sistema armazena a ordem e tenta reenviá-la mais tarde. |
+
+***
