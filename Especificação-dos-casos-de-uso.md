@@ -55,6 +55,9 @@
 | **Fluxo principal** | 1. O usuário acessa a opção de consulta de status.<br>2. O sistema recupera o status das ordens junto à API da B3.<br>3. O sistema exibe o status atualizado das ordens para o usuário. |
 | **Fluxo Alternativo** | Não aplicável. |
 | **Fluxo Exceção** | 2a. Se a API da B3 não responder, o sistema informa o usuário e solicita que tente novamente mais tarde. |
+
+***
+
 | **Identificação**  | UC-06: Consulta de Histórico |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário consulte o histórico de suas transações de compra e venda. |
@@ -67,7 +70,7 @@
 
 ***
 
-| **Identificação**  | UC-08: Visualização de O/D/C por Ação |
+| **Identificação**  | UC-07: Visualização de O/D/C por Ação |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize suas ordens de compra e venda por ação específica. |
 | **Atores**        | Usuário |
@@ -79,7 +82,7 @@
 
 ***
 
-| **Identificação**  | UC-09: Envio de O/D/C com Gatilho |
+| **Identificação**  | UC-08: Envio de O/D/C com Gatilho |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário configure ordens de compra ou venda com gatilhos automáticos. |
 | **Atores**        | Usuário |
@@ -91,7 +94,7 @@
 
 ***
 
-| **Identificação**  | UC-10: Visualização da Carteira |
+| **Identificação**  | UC-09: Visualização da Carteira |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize o estado atual da sua carteira de investimentos. |
 | **Atores**        | Usuário |
@@ -103,7 +106,7 @@
 
 ***
 
-| **Identificação**  | UC-11: Envio de O/C/O/V pela Carteira |
+| **Identificação**  | UC-10: Envio de O/C/O/V pela Carteira |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário envie ordens de compra, venda ou outras operações diretamente a partir da visualização da carteira. |
 | **Atores**        | Usuário |
@@ -115,7 +118,7 @@
 
 ***
 
-| **Identificação**  | UC-12: Visualização de Extrato por Período |
+| **Identificação**  | UC-11: Visualização de Extrato por Período |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize o extrato de suas operações em um período específico. |
 | **Atores**        | Usuário |
@@ -127,7 +130,7 @@
 
 ***
 
-| **Identificação**  | UC-13: Visualização das Ações |
+| **Identificação**  | UC-12: Visualização das Ações |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize as ações disponíveis no mercado. |
 | **Atores**        | Usuário |
@@ -139,7 +142,7 @@
 
 ***
 
-| **Identificação**  | UC-14: Visualização de Altas e Baixas |
+| **Identificação**  | UC-13: Visualização de Altas e Baixas |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize as ações com as maiores altas e baixas do dia. |
 | **Atores**        | Usuário |
@@ -151,7 +154,7 @@
 
 ***
 
-| **Identificação**  | UC-15: Visualização de Gráficos |
+| **Identificação**  | UC-14: Visualização de Gráficos |
 |-------------------|-----------------|
 | **Função**        | Permitir que o usuário visualize gráficos das ações e de sua carteira. |
 | **Atores**        | Usuário |
