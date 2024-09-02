@@ -1,7 +1,7 @@
 # Diagrama UML
 ![image](https://github.com/user-attachments/assets/df5b8077-87cb-41e3-9a38-9de0a59c847d)
 
-#Especificação dos Casos de Uso
+# Especificação dos Casos de Uso
 | **Identificação**  | UC-01: Cadastro |
 |-------------------|-----------------|
 | **Função**        | Permitir que um usuário novo se cadastre no sistema Homebroker. |
