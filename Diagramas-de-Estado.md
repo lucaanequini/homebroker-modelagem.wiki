@@ -1,5 +1,5 @@
 ## Ordem de Compra
-![image](https://github.com/user-attachments/assets/4714b22c-09b1-4969-a8b5-c14aecf51400)
+![image](https://github.com/user-attachments/assets/e2bac62b-e0ca-4d1c-9cdb-c45129b1c196)
 
 ## Ordem de Venda
-![image](https://github.com/user-attachments/assets/e8afed9a-c351-4209-a4b4-bb97fe180800)
+![image](https://github.com/user-attachments/assets/7acc1316-67cd-4f24-99f8-930beb82051d)
